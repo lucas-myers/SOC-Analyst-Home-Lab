@@ -28,6 +28,7 @@ My home lab that is running on Proxmox. I am using it to learn how to monitor a 
 - Filtering out noisy DHCP lease logs and writing better rules for pfSense/auth events
 - full writeups of attack and response(starting with basic scans and login attempts)
 
+## Architecture
 ```mermaid
 flowchart TB
     subgraph WAN["Home Network / WAN"]
