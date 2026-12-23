@@ -32,7 +32,7 @@ My home lab that is running on Proxmox. I am using it to learn how to monitor a 
 ```mermaid
 flowchart TB
     subgraph WAN["Home Network / WAN"]
-        ISP["ISP / Home Router<br/>192.168.1.0/24"]
+        ISP["ISP / Home Router<br/>192.168.1.x/24"]
     end
 
     subgraph PROXMOX["Proxmox VE Host (16 GB RAM)"]
