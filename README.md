@@ -1,4 +1,4 @@
-# SOC-Analyst-Home-Lab
+# SOC Analyst Home Lab
 
 My home lab that is running on Proxmox. I am using it to learn how to monitor a network, configure log ingestion, and get familiar with basic attack/defense workflows.
 
