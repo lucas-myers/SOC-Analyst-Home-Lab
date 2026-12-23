@@ -6,6 +6,9 @@ My home lab that is running on Proxmox. I am using it to learn how to monitor a 
 - Ryzen 3 3300X, GTX 1060 6GB, 16GB RAM (planning to bump this to 32GB)
 - Running Proxmox VE. Since I only have 16GB of RAM, I don't keep every VM running at once, I just spin up what I need for whatever I'm testing mostly turning kali and windows11 server off and on.
 
+<img width="437" height="427" alt="image" src="https://github.com/user-attachments/assets/d1e4ab77-9443-48a6-913c-6337530092a4" />
+
+
 ## What is inside my lab
 - **pfSense** (`192.168.50.1`) - firewall/router on `vmbr1`
 - **Ubuntu Server** - running Wazuh in Docker and OWASP Juice Shop
